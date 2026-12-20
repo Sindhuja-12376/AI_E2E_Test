@@ -1,0 +1,12 @@
+{
+  "name": "leaftaps-playwright-tests",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test login.spec.ts",
+    "test:account": "playwright test create-account.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
